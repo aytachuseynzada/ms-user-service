@@ -4,7 +4,7 @@ import com.example.msuserservice.dao.dto.UserRequestDto;
 import com.example.msuserservice.dao.dto.UserResponseDto;
 import com.example.msuserservice.dao.entity.UserEntity;
 
-public class UserMapper {
+public interface UserMapper {
     public static UserEntity mapToEntity(UserRequestDto dto) {
         return UserEntity.builder()
                 .name(dto.getName())
